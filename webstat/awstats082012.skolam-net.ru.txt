@@ -1,0 +1,945 @@
+AWSTATS DATA FILE 7.0 (build 1.971)
+# If you remove this file, all statistics for date 201208 will be lost/reset.
+# Last config file used to build this data file was /usr/local/etc/awstats/awstats.skolam-net.ru.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 2003                
+POS_TIME 2674                
+POS_VISITOR 31350               
+POS_DAY 40427               
+POS_DOMAIN 3507                
+POS_LOGIN 3739                
+POS_ROBOT 3894                
+POS_WORMS 4473                
+POS_EMAILSENDER 4604                
+POS_EMAILRECEIVER 4747                
+POS_SESSION 41263               
+POS_SIDER 41467               
+POS_FILETYPES 4882                
+POS_DOWNLOADS 5065                
+POS_OS 5113                
+POS_BROWSER 5345                
+POS_SCREENSIZE 6299                
+POS_UNKNOWNREFERER 6373                
+POS_UNKNOWNREFERERBROWSER 6998                
+POS_ORIGIN 7105                
+POS_SEREFERRALS 7250                
+POS_PAGEREFS 7434                
+POS_SEARCHWORDS 9688                
+POS_KEYWORDS 25288               
+POS_MISC 2338                
+POS_ERRORS 29907               
+POS_CLUSTER 3595                
+POS_SIDER_404 30023               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20120901001031 1 0 7964734220119
+FirstTime 20120801001016
+LastTime 20120831230243
+LastUpdate 20120901010102 1 0 0 0 0
+TotalVisits 365                 
+TotalUnique 225                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 228                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 3 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 43 135 739149 40 87 217189
+1 11 34 215676 31 42 176751
+2 36 85 464567 27 61 187120
+3 8 8 44864 43 53 240947
+4 16 17 98994 36 38 193963
+5 5 10 74585 65 72 351090
+6 20 38 432230 36 47 247431
+7 9 9 50472 38 49 224076
+8 25 90 523218 101 149 328226
+9 43 193 862549 27 100 225791
+10 67 279 1619855 39 178 376496
+11 47 197 1154798 41 120 311594
+12 69 243 1365385 42 176 385536
+13 40 143 728912 54 112 435887
+14 54 184 1045720 37 110 242107
+15 77 230 1332325 29 117 297661
+16 73 258 1547538 35 146 391555
+17 65 119 751447 31 83 315933
+18 24 103 598085 38 94 393270
+19 31 156 857355 40 107 290767
+20 37 67 340802 32 69 235068
+21 25 45 248633 32 56 208804
+22 34 97 468680 31 70 185233
+23 24 83 468934 32 63 197014
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 883 2823 16034773
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 12
+yandex 689 3759512 20120831224438 0
+mail\.ru 86 638216 20120830075348 0
+bot[\s_+:,\.\;\/\\-] 79 308500 20120830225755 0
+crawl 31 173848 20120831053325 0
+googlebot 30 123465 20120831135501 0
+rambler 14 84831 20120831183540 0
+[\s_+:,\.\;\/\\-]bot 6 36923 20120827174208 0
+favicon 3 16824 20120820195907 0
+powermarks 2 11216 20120814132536 0
+no_user_agent 2 18593 20120823171952 0
+surveybot 2 11216 20120825083748 0
+mj12bot 2 14151 20120817094228 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+php 27 192124 0 0
+css 216 461028 0 0
+html 594 3502846 0 0
+jpg 463 9042069 0 0
+htm 262 1775892 0 0
+gif 1261 1060814 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS 18
+linuxandroid 130
+winxp 1070
+winlong 112
+win2000 24
+win95 6
+winunknown 8
+wince 2
+win2003 13
+linuxdebian 1
+unix 2
+winnt 8
+linuxubuntu 8
+win98 2
+linux 41
+win7 1076
+macosx 209
+winme 4
+Unknown 107
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 58
+msie6.0 175
+webcapture 2
+android 84
+sonyericsson 24
+opera9.7 12
+chrome21.0.1180.77 13
+safari4.0.5 23
+firefox8.0 2
+firefox9.0 12
+opera9.00 4
+msie3.02 2
+opera9.80 502
+safari5.0.2 11
+msie8.0 317
+firefox13.0.1 14
+netscape0.91 4
+firefox3.5.8 21
+chrome21.0.1180.79 166
+msie7.0 125
+chrome17.0.963.46 34
+msie2.0 4
+chrome21.0.1180.83 135
+firefox9.0.1 18
+opera9.64 18
+msie9.0 211
+firefox3.6.10 6
+chrome18.0.1025.1634 41
+Unknown 14
+firefox3.0.8 7
+firefox11.0 14
+chrome9.0.597.107 2
+netscape4.61 2
+chrome17.0.963.56 12
+chrome21.0.1180.75 23
+iceweasel 1
+chrome21.0.1180.60 108
+chrome18.0.1025.166 22
+firefox3.0.4 1
+opera9.01 2
+firefox10.0.1 13
+safari6.0 10
+firefox3.5.15 10
+msie5.5 6
+chrome20.0.1132.57 28
+firefox12.0 65
+safari5.1.7 18
+firefox3.6.23 1
+netscape0.6 2
+mozilla 66
+netscape5.0 1
+firefox14.0.1 216
+firefox3.0.6 11
+firefox6.0 12
+safari5.1 133
+firefox3.6.12 20
+chrome15.0.874.106 8
+safari 14
+firefox3.6.8 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 8
+Opera/9.80_(Android;_Opera_Mini/6.5.27482/28.2173;_U;_ru)_Presto/2.8.119_Version/11.10 20120801162837
+Mozilla/4.0_(compatible;) 20120815165535
+Opera/9.80_(Android;_Opera_Mini/7.0.29952/28.2282;_U;_ru)_Presto/2.8.119_Version/11.10 20120821143302
+Mozilla/5.0_(compatible;_Add_Catalog/2.1;) 20120831114649
+SearchBot 20120821170049
+Mozilla/4.0_(compatible;_Blog_Search;) 20120828150624
+Opera/9.80_(Android;_Opera_Mini/5.1.22460/28.2313;_U;_ru)_Presto/2.8.119_Version/11.10 20120828190134
+Mozilla/3.0_(compatible;_Indy_Library) 20120814142846
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+SearchBot 20120821170049
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 71 82
+From1 2 2
+From2 170 170
+From3 271 291
+From4 369 2278
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 3
+google 31 31
+rambler 3 3
+yandex 136 136
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 74
+http://wmcash-change.com 16 16
+http://worldmonitoring.ru 14 14
+http://go.mail.ru/search 13 13
+http://www.sex-cake.com 12 12
+http://hdonly.ru 10 10
+http://cadovods.ru 10 10
+http://kreved.net 8 8
+http://kinolenta.pp.ua 8 8
+http://miniatury.net 8 8
+http://www.yellavto.ru/rub131os0carci1141mdrarb.htm 7 7
+http://gazoprovod-moskva.ru 2 2
+http://playpw.rolevaya.net 2 2
+https://viewhue.com 4 4
+http://xn----7sbhagdbck2epbabs6b.xn--p1ai 2 2
+http://www.supertova.com 4 4
+http://dachnoetsarstvo.bbhit.ru 2 2
+http://mostfind.com 2 2
+http://girlstyle.info 2 2
+http://www.avto-portal.ru/175771.html 1 1
+http://eroform.ru 2 2
+http://oboifon.ru 2 2
+http://www.giftsburg.ru 2 2
+http://myltivarka.ru 2 2
+http://www.artparquet.ru 2 2
+http://buduar.info 4 4
+http://serials-onlines.ru 2 2
+http://eurasia.msk.ru 6 6
+http://www.sexlifetube.com 4 4
+http://snttopolek.8bb.ru 2 2
+http://psyhologanet.ru 2 2
+http://www.sax-sex.com.ua 2 2
+http://erotika-foto.com 4 4
+http://photo-lol.com 2 2
+http://www.simferopol.info 6 6
+http://vmiretrav.pogovorim.su 2 2
+http://gilina.ru 2 2
+http://www.supersait.biz 2 2
+http://zontcentrum.ru 4 4
+http://technique.utrolive.ru 2 2
+http://gazetart.su 4 4
+http://shooterking.ru 2 2
+http://shopozona.ru 4 4
+http://postel-kiev.com.ua 2 2
+http://ogorodinfo.2bb.ru 2 2
+http://avena.com.ua 4 4
+http://packminecraft.ru 2 2
+http://animalse.dogbb.ru 2 2
+http://utrolive.ru 4 4
+http://www.design-interiors.com.ua 4 4
+http://hozvo.7bb.ru 4 4
+http://www.yellavto.ru/f2506 3 3
+http://softkatalog.ru 2 2
+http://maxalt.ru 1 1
+http://thesportlive.ru 4 4
+http://zel-klimat.ru 2 2
+http://fingerfate.net 2 2
+http://androidmaniy.ru 4 4
+http://worldforex.us/ru 2 2
+http://www.bmwclub.ru/vb/showthread.php 1 1
+http://www.infoextendedautowarranty.com 4 4
+http://sova.owitch.ru 2 2
+http://obl-info.ru 1 1
+http://www.velomagazin.com.ua 2 2
+http://go.mail.ru/search_images 0 20
+http://mazzquito.com 2 2
+http://budya.net 2 2
+http://mmoanons.ru 4 4
+http://www.obl-info.ru 3 3
+http://guildoftraders.ru 2 2
+http://kinoevro.com 2 2
+http://e-kolhoz.ru 1 1
+http://www.ledyz.ru 4 4
+http://ofira.ru 2 2
+http://apriorika.7bb.ru 2 2
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 103
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 8
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 7
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 5
+%d0%b4%d1%80%d0%b5%d0%bd%d0%b0%d0%b6+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d1%82%d1%83%d0%b0%d1%80%d0%b5%d0%b3%d0%b5 5
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%85%d0%be%d0%bb%d0%be%d0%b4%d0%b8%d0%bb%d1%8c%d0%bd%d0%b8%d0%ba%d0%be%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 4
+%d1%81%d0%ba%d0%be%d0%bb%d0%b0%d0%bc+%d0%bd%d0%b5%d1%82 3
+www.skolam-net.ru 3
+%c3%a4%c3%b0%c3%a5%c3%ad%c3%a0%c3%a6+%c3%ab%c3%ae%c3%a1%c3%ae%c3%a2%c3%ae%c3%a3%c3%ae+%c3%b1%c3%b2%c3%a5%c3%aa%c3%ab%c3%a0+%c3%a2+%c3%b2%c3%b3%c3%a0%c3%b0%c3%a5%c3%a3%c3%a5 3
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 3
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 3
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%b0%d0%b2%d1%82%d0%be+%d1%81%d1%82%d1%91%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d0%b5%d0%b9+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%81%d0%ba%d0%be%d0%bb%d1%8b+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be+%d0%b4%d0%bb%d1%8f+%d0%bb%d0%b0%d0%b4%d0%b0+%d0%bf%d1%80%d0%b8%d0%be%d1%80%d0%b0+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f 1
+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5 1
+skolam-net 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%b8+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0. 1
+skolamnet.net 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%81%d0%ba%d0%be%d0%bb%d1%8b+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5 2
+%d1%81%d0%ba%d0%be%d0%bb%d1%8b+%d0%b8+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd%d1%8b+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%bd%d0%b0+%d0%bb%d0%b0%d0%bd%d1%81%d0%b5%d1%80+10 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8+%d0%ba%d1%83%d1%80%d0%ba%d0%b8%d0%bd%d0%be 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d1%91%d0%ba%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f 1
+%d0%b2%d0%be%d1%81%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be 1
+%d1%82%d0%be%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b0+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%bd%d0%b8%d1%81%d1%81%d0%b0%d0%bd+%d1%82%d0%b5%d0%b0%d0%bd%d0%b0+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b2%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+.%d0%bd%d0%b5%d1%82 1
+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%c3%ab%c3%ae%c3%a1%c3%ae%c3%a2%c3%ae%c3%a5+%c3%b1%c3%b2%c3%a5%c3%aa%c3%ab%c3%ae+%c3%b2%c3%b0%c3%a5%c3%b1%c3%ad%c3%b3%c3%ab%c3%ae+%c3%ae%c3%b2+%c3%af%c3%a5%c3%b0%c3%a5%c3%ac%c3%a5%c3%ad%c3%bb+%c3%af%c3%ae%c3%a3%c3%ae%c3%a4%c3%bb 1
+%f2%f0%f3%e6%e5%ed%ed%e8%ea%e8+%ed%e0+%eb%ee%e1%ee%e2%ee%ec+%f1%f2%e5%ea%eb%e5 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 2
+skolam-net.ru 1
+%d0%bf%d1%80%d0%b8+%d0%bf%d0%be%d0%b2%d1%80%d0%b5%d0%b6%d0%b4%d0%b5%d0%bd%d0%b8%d0%b8+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%b4%d0%be%d0%bc%d0%b0%d1%88%d0%bd%d0%b8%d0%b9 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d0%b2%d0%b0%d0%be 1
+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd%d1%8b+%d1%81%d0%ba%d0%be%d0%bb%d1%8b 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d1%91%d0%ba%d0%bb%d0%be+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 3
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%c2%ab%d0%b0%d0%b1%d1%80%d0%be%c2%bb 3
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d0%b5+%d1%81%d1%82%d1%91%d0%ba%d0%bb%d0%b0+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%e4%ee%ec%e0%f8%ed%e8%e9 1
+http+//skolam-net.ru/ 1
+%d1%82%d1%80%d1%83%d0%b6%d0%b5%d0%bd%d0%bd%d0%b8%d0%ba%d0%b8+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5 1
+%c3%b0%c3%a5%c3%ac%c3%ae%c3%ad%c3%b2+%c3%b5%c3%ae%c3%ab%c3%ae%c3%a4%c3%a8%c3%ab%c3%bc%c3%ad%c3%a8%c3%aa%c3%ae%c3%a2+%c3%b5%c3%a8%c3%ac%c3%aa%c3%a8 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bc%d0%b5%d0%b1%d0%b5%d0%bb%d0%b8+%d1%81%d0%ba%d0%be%d0%bb%d1%8b+%d0%bd%d0%b0+%d1%81%d1%82%d0%be%d0%bb%d0%b5 1
+%d0%bb%d0%b0%d0%bd%d1%81%d0%b5%d1%80+10+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 2
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b4%d0%bb%d1%8f+%d0%b8%d0%bd%d0%be%d0%bc%d0%b0%d1%80%d0%be%d0%ba+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%b8+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%b2+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%ba%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%bb+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 2
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5 1
+%e0%e2%f2%ee%ec%ee%e1%e8%eb%fc%ed%fb%e5+%f1%f2%e5%ea%eb%e0+%eb%ee%e1%ee%e2%ee%e5+%f5%e8%ec%ea%e8 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 2
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 3
+%c3%a4%c3%ae%c3%ac%c3%a0%c3%b8%c3%ad%c3%a8%c3%a9 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d0%b5%d0%b9+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%bd%d0%b5%d1%82 1
+%d1%80%d0%b5%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be+%d1%82%d1%80%d0%b5%d1%81%d0%bd%d1%83%d0%bb%d0%be+%d0%be%d1%82+%d0%bf%d0%b5%d1%80%d0%b5%d0%bc%d0%b5%d0%bd%d1%8b+%d0%bf%d0%be%d0%b3%d0%be%d0%b4%d1%8b 1
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b8%d1%82%d1%8c+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be+daf+105+%d0%b2+%d0%b3.+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b2%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%bf%d1%80%d0%be%d1%84%d0%b5%d1%81%d1%81%d0%b8%d0%be%d0%bd%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 1
+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d1%85+%d1%81%d1%82%d1%91%d0%ba%d0%be%d0%bb 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be+%d0%bd%d0%b0+%d0%b3%d0%b0%d0%b7%d0%b5%d0%bb%d1%8c+2705+%d0%ba%d1%83%d0%bf%d0%b8%d1%82%d1%8c+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be 3
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d0%bd%d0%b5+%d0%b2%d0%b8%d0%b4%d0%bd%d0%be 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0 1
+crjkfv+ytn 1
+%d1%81%d1%82%d1%91%d0%ba%d0%bb%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d0%b5+%d0%bd%d0%b0+%d0%b0%d0%b2%d1%82%d0%be 1
+%d1%83%d0%b4%d0%b0%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f+%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 3
+%c3%b0%c3%a5%c3%ac%c3%ae%c3%ad%c3%b2+%c3%a0%c3%a2%c3%b2%c3%ae%c3%b1%c3%b2%c3%a5%c3%aa%c3%ae%c3%ab+%c3%a2+%c3%b5%c3%a8%c3%ac%c3%aa%c3%a0%c3%b5 1
+%d1%81%d0%ba%d0%be%d0%bb+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82 1
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd%d1%8b+%d0%bd%d0%b0+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+%c3%b0%c3%a5%c3%ac%c3%ae%c3%ad%c3%b2+%c3%b1%c3%aa%c3%ae%c3%ab%c3%ae%c3%a2+%c3%b1%c3%b2%c3%a5%c3%aa%c3%ab%c3%a0+%c2%ab%c3%a0%c3%a1%c3%b0%c3%ae%c2%bb 2
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 119
+%d1%80%d0%b5%d0%bc%d0%be%d0%bd%d1%82 74
+%d0%b2 53
+%d1%85%d0%b8%d0%bc%d0%ba%d0%b8 48
+%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 44
+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0 42
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b3%d0%be 35
+%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb 21
+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb 21
+%d0%bd%d0%b0 18
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b0 14
+%c3%a4%c3%b0%c3%a5%c3%ad%c3%a0%c3%a6 3
+%f5%e8%ec%ea%e8 1
+%d1%85%d0%be%d0%bb%d0%be%d0%b4%d0%b8%d0%bb%d1%8c%d0%bd%d0%b8%d0%ba%d0%be%d0%b2 4
+%c3%b5%c3%a8%c3%ac%c3%aa%c3%a8 2
+%d0%bb%d0%b0%d0%bd%d1%81%d0%b5%d1%80 2
+%d1%81%d0%ba%d0%be%d0%bb 1
+%d1%81%d1%82%d1%91%d0%ba%d0%bb%d0%b0 2
+%e0%e2%f2%ee%ec%ee%e1%e8%eb%fc%ed%fb%e5 1
+%d0%b3. 1
+%d1%81%d1%82%d1%91%d0%ba%d0%be%d0%bb 2
+%d0%b4%d1%80%d0%b5%d0%bd%d0%b0%d0%b6 5
+%c3%b1%c3%aa%c3%ae%c3%ab%c3%ae%c3%a2 2
+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d1%85 2
+%d1%80%d0%b5%d0%be%d0%bd%d1%82 1
+2705 1
+%d0%bf%d1%80%d0%b8 1
+%d1%82%d1%80%d0%b5%d1%81%d0%bd%d1%83%d0%bb%d0%be 1
+%c2%ab%c3%a0%c3%a1%c3%b0%c3%ae%c2%bb 2
+skolam-net 1
+%d0%bc%d0%b5%d0%b1%d0%b5%d0%bb%d0%b8 1
+//skolam-net.ru/ 1
+%c3%ae%c3%b2 1
+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9 1
+%d1%81%d1%82%d1%91%d0%ba%d0%bb 1
+%f2%f0%f3%e6%e5%ed%ed%e8%ea%e8 1
+skolamnet.net 1
+%d0%ba%d1%83%d0%bf%d0%b8%d1%82%d1%8c 1
+10 2
+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8f 10
+%d0%bb%d0%be%d0%b2%d0%be%d0%b2%d0%be%d0%b3%d0%be 1
+%eb%ee%e1%ee%e2%ee%e5 1
+%c3%ab%c3%ae%c3%a1%c3%ae%c3%a2%c3%ae%c3%a5 1
+crjkfv 1
+%d1%81%d0%ba%d0%be%d0%bb%d1%8b 6
+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5 1
+%d0%bd%d0%b5%d1%82 4
+%d0%b2%d0%b8%d0%b4%d0%bd%d0%be 1
+www.skolam-net.ru 3
+%c3%b2%c3%b0%c3%a5%c3%b1%c3%ad%c3%b3%c3%ab%c3%ae 1
+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 2
+%c3%b2%c3%b3%c3%a0%c3%b0%c3%a5%c3%a3%c3%a5 3
+%eb%ee%e1%ee%e2%ee%ec 1
+%d0%b7%d0%b0%d0%bc%d0%b5%d0%bd%d0%b8%d1%82%d1%8c 1
+%d0%b0%d0%b2%d1%82%d0%be 3
+%d1%81%d0%ba%d0%be%d0%bb%d0%b0%d0%bc 3
+%d0%bd%d0%b5 1
+%d0%b2%d0%be%d1%81%d1%81%d1%82%d0%b0%d0%bd%d0%be%d0%b2%d0%b8%d1%82%d1%8c 1
+%c2%ab%d0%b0%d0%b1%d1%80%d0%be%c2%bb 3
+%d1%83%d0%b4%d0%b0%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5 1
+%d0%b3%d0%b0%d0%b7%d0%b5%d0%bb%d1%8c 1
+skolam-net.ru 1
+%d0%b4%d0%be%d0%bc%d0%b0%d1%88%d0%bd%d0%b8%d0%b9 1
+%c3%b5%c3%a8%c3%ac%c3%aa%c3%a0%c3%b5 1
+%c3%a0%c3%a2%c3%b2%c3%ae%c3%b1%c3%b2%c3%a5%c3%aa%c3%ae%c3%ab 1
+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd%d1%8b 3
+ytn 1
+%d0%bb%d0%b0%d0%b4%d0%b0 1
+%d0%bf%d0%be%d0%b3%d0%be%d0%b4%d1%8b 1
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82 11
+%e4%ee%ec%e0%f8%ed%e8%e9 1
+%c3%af%c3%a5%c3%b0%c3%a5%c3%ac%c3%a5%c3%ad%c3%bb 1
+%d1%82%d1%80%d1%83%d0%b6%d0%b5%d0%bd%d0%bd%d0%b8%d0%ba%d0%b8 1
+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b5 14
+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0. 1
+http 1
+%d0%be%d1%82 1
+%d0%bf%d0%be%d0%b2%d1%80%d0%b5%d0%b6%d0%b4%d0%b5%d0%bd%d0%b8%d0%b8 1
+%c3%b1%c3%b2%c3%a5%c3%aa%c3%ab%c3%a0 5
+%d0%a5%d0%b8%d0%bc%d0%ba%d0%b8 9
+%d0%b8 3
+%c3%b5%c3%ae%c3%ab%c3%ae%c3%a4%c3%a8%c3%ab%c3%bc%c3%ad%c3%a8%c3%aa%c3%ae%c3%a2 2
+%d1%82%d1%83%d0%b0%d1%80%d0%b5%d0%b3%d0%b5 5
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%bc 14
+%c3%b1%c3%b2%c3%a5%c3%aa%c3%ab%c3%ae 1
+%c3%a4%c3%ae%c3%ac%c3%a0%c3%b8%c3%ad%c3%a8%c3%a9 1
+%d1%81%d0%ba%d0%be%d0%bb%d0%be%d0%b2 14
+%d1%82%d0%be%d0%bd%d0%b8%d1%80%d0%be%d0%b2%d0%ba%d0%b0 1
+%d1%81%d1%82%d0%be%d0%bb%d0%b5 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d1%85 8
+%d0%b0%d0%b2%d1%82%d0%be%d0%bc%d0%be%d0%b1%d0%b8%d0%bb%d0%b5%d0%b9 3
+%c3%b0%c3%a5%c3%ac%c3%ae%c3%ad%c3%b2 5
+%d0%bf%d1%80%d0%be%d1%84%d0%b5%d1%81%d1%81%d0%b8%d0%be%d0%bd%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b9 1
+%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%be 10
+%d0%bf%d1%80%d0%b8%d0%be%d1%80%d0%b0 1
+.%d0%bd%d0%b5%d1%82 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d0%be%d0%b5 11
+%d0%ba%d1%83%d1%80%d0%ba%d0%b8%d0%bd%d0%be 1
+%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%bb%d0%b0 3
+%ed%e0 1
+daf 1
+%f1%f2%e5%ea%eb%e0 1
+%d1%82%d1%80%d0%b5%d1%89%d0%b8%d0%bd 14
+105 1
+%d0%bf%d0%b5%d1%80%d0%b5%d0%bc%d0%b5%d0%bd%d1%8b 1
+%d1%80%d0%ba%d0%bc%d0%be%d0%bd%d1%82 1
+%d0%b2%d1%85%d0%b8%d0%bc%d0%ba%d0%b0%d1%85 1
+%f1%f2%e5%ea%eb%e5 1
+%d1%81%d1%82%d1%91%d0%ba%d0%bb%d0%be 1
+%d1%82%d0%b5%d0%b0%d0%bd%d0%b0 1
+%d0%b4%d0%bb%d1%8f 2
+%d0%bd%d0%b8%d1%81%d1%81%d0%b0%d0%bd 1
+%d0%bb%d0%be%d0%b1%d0%be%d0%b2%d1%8b%d0%b5 4
+%c3%ab%c3%ae%c3%a1%c3%ae%c3%a2%c3%ae%c3%a3%c3%ae 3
+%d0%a0%d0%b5%d0%bc%d0%be%d0%bd%d1%82%d0%b0%d0%b2%d1%82%d0%be%d1%81%d1%82%d0%b5%d0%ba%d0%be%d0%bb 1
+%d0%b2%d0%b0%d0%be 1
+%c3%af%c3%ae%c3%a3%c3%ae%c3%a4%c3%bb 1
+%d1%81%d1%82%d0%b5%d0%ba%d0%bb 2
+%d0%b8%d0%bd%d0%be%d0%bc%d0%b0%d1%80%d0%be%d0%ba 1
+%c3%a2 4
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+503 51 10659
+206 5 38604
+404 755 1412628
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 48
+/map.php 1 -
+/phpMyAdmin/index.php 1 -
+/sitemap.xml 2 -
+/robots.txt 114 -
+/apple-touch-icon.png 16 -
+/company.html 1 -
+/site_map.htm 1 -
+/admin.php 1 -
+/contact 1 -
+/site_map.html 1 -
+/contacts 1 -
+/map.html 1 -
+/feedback.htm 1 -
+/feedback 1 -
+/help.html 1 -
+/wp-admin/ 1 -
+/contacts.html 1 -
+/about.html 1 -
+/company 1 -
+/feedback.php 1 -
+/feedback.html 1 -
+/blog//wp-login.php 1 -
+/forum/viewtopic.phpindex.php 1 http://skolam-net.ru/forum/viewtopic.phpindex.php
+/map.htm 1 -
+/info.php 1 -
+/company.php 1 -
+/apple-touch-icon-precomposed.png 20 -
+/forum/viewtopic.php 2 -
+/wp//wp-login.php 1 -
+/map 1 -
+/info.htm 1 -
+/about.php 2 -
+/info.html 1 -
+/company.htm 1 -
+/administrator/index.php 4 http://skolagavrilovo.ru/administrator/index.php
+/contacts.htm 1 -
+//wp-login.php 1 -
+/support.php 1 -
+/contact.html 1 -
+/contact.php 1 -
+/site_map.php 1 -
+/about 1 -
+/administrator/ 1 -
+/images/cn_bg.jpg 553 http://www.skolam-net.ru/css/style.css
+/wordpress//wp-login.php 1 -
+/index.php 2 -
+/wp-login.php 2 -
+/about.htm 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 228
+178.137.129.128 44 44 246752 20120829204543
+95.168.172.156 44 44 246752 20120831030102
+93.170.1.53 36 36 201888 20120815180206
+109.120.157.179 32 32 179456 20120831114649
+209.172.34.155 21 21 147550 20120823172005
+87.255.14.67 18 40 173722 20120816141349
+193.0.212.119 18 18 100944 20120815022020
+188.120.239.184 15 15 89887 20120829133022
+213.110.133.221 14 14 78512 20120828150624
+89.169.218.136 12 31 178625 20120825124840
+87.255.1.5 3 12 69201 20120825124928
+178.210.65.27 1 1 5608 20120821024638
+83.149.8.122 7 17 96387 20120807201759
+95.221.75.184 1 10 59197 20120819152800
+193.189.68.146 2 11 64805 20120802163021
+95.65.74.138 1 1 5608 20120821090851
+194.84.117.131 2 11 64805 20120815081835
+84.253.98.129 3 12 69819 20120821101316
+217.69.135.91 0 20 161728 
+178.218.209.214 1 1 5608 20120815065002
+176.9.111.204 2 2 11216 20120804150254
+46.188.28.6 6 18 109103 20120819004113
+87.255.14.112 2 11 64805 20120813102105
+95.25.214.221 5 33 146860 20120808175026
+128.75.36.232 4 4 22174 20120823152229
+95.27.76.211 1 2 7846 20120816162333
+87.255.4.34 6 42 129610 20120816131229
+178.140.98.184 4 13 75556 20120827124553
+217.150.0.98 2 11 64805 20120814083136
+213.171.32.146 1 5 49464 20120806155646
+195.43.128.119 10 10 56080 20120824232725
+109.188.77.85 6 24 69948 20120806130606
+89.175.24.33 1 10 56133 20120808094008
+91.197.131.82 1 1 5608 20120808221730
+193.169.32.8 1 10 56133 20120818024327
+95.25.148.214 1 10 56133 20120802113437
+195.149.104.150 2 11 64805 20120806160855
+95.221.108.37 7 38 225910 20120829131921
+128.75.45.203 1 1 5479 20120826094839
+83.149.8.103 5 16 92387 20120807153528
+95.165.176.103 2 11 64805 20120827162442
+89.169.209.21 6 16 97470 20120826215801
+79.120.49.10 1 10 56133 20120817161339
+213.87.130.165 2 12 65473 20120807121358
+217.118.66.19 1 10 56133 20120823233453
+94.253.108.131 3 12 68436 20120817002137
+178.219.32.50 3 12 65672 20120829164400
+83.149.8.252 2 12 14948 20120827123232
+84.253.99.1 2 11 64805 20120829124637
+89.255.92.93 2 11 61612 20120827122802
+92.241.245.126 1 1 5608 20120822003409
+95.25.247.92 1 2 7846 20120801205047
+85.115.248.88 1 10 55668 20120803000710
+178.177.169.116 5 15 91991 20120802081000
+195.16.59.58 1 10 57685 20120822120702
+46.38.63.18 8 8 47683 20120816104027
+87.255.14.149 3 23 70916 20120824224504
+176.14.221.33 5 19 127296 20120820134350
+141.0.10.87 3 21 117409 20120828190132
+87.255.19.88 2 11 64805 20120816182536
+46.4.121.230 2 2 11216 20120821230522
+89.169.171.21 4 13 77108 20120801234702
+46.39.34.2 4 13 77108 20120830202835
+79.164.248.232 1 10 56133 20120807000245
+89.107.205.86 1 10 56133 20120807103245
+193.106.136.55 6 6 33648 20120824205739
+95.25.45.243 2 11 64805 20120816230306
+77.41.7.220 4 13 72363 20120801001045
+109.207.13.57 6 6 36467 20120810200841
+199.19.249.196 3 3 21440 20120815170024
+95.24.45.101 4 14 74740 20120822181131
+217.118.66.7 3 12 69948 20120801105754
+95.27.60.39 4 32 176245 20120807221009
+85.223.154.62 1 10 56133 20120820185457
+80.239.242.118 3 12 69948 20120821143302
+213.85.129.99 3 21 120938 20120830163848
+83.149.9.9 3 12 69948 20120805143449
+95.25.252.70 1 2 7846 20120828163552
+194.190.21.31 1 10 56133 20120830122646
+83.149.9.30 2 11 64805 20120818152004
+91.76.173.149 5 14 78776 20120812163934
+87.255.1.19 5 15 89227 20120825142123
+178.176.134.73 4 14 84831 20120820153333
+79.164.255.218 8 18 79223 20120831152229
+213.87.134.224 1 10 56133 20120820192502
+81.176.230.39 1 1 5608 20120812090438
+212.248.116.156 2 13 65563 20120824091436
+95.220.239.125 2 11 64805 20120805165442
+193.106.136.63 4 4 22432 20120814032559
+109.207.13.42 1 1 5608 20120810175014
+95.84.138.10 3 21 117409 20120815095614
+83.149.8.129 4 14 51757 20120807001425
+92.36.81.122 3 13 75701 20120831154447
+83.149.8.220 2 11 14280 20120823134812
+95.25.56.242 1 10 56133 20120803003637
+195.211.192.80 4 15 94097 20120824152050
+89.146.93.8 1 1 5608 20120830152639
+193.106.136.38 2 2 11216 20120831172207
+95.72.102.80 3 12 69948 20120802141720
+89.169.96.97 3 12 71965 20120830082243
+89.255.92.30 2 13 62340 20120812235920
+87.255.1.17 5 23 134753 20120816152136
+178.125.175.74 1 6 52153 20120815052455
+83.149.8.151 6 24 89089 20120817100015
+193.106.136.45 8 8 44864 20120808083942
+213.134.222.190 2 11 61276 20120828090639
+79.111.165.173 2 11 64805 20120827170320
+93.182.34.218 4 13 74344 20120820111514
+83.149.9.36 4 16 76086 20120812120742
+93.191.77.6 1 1 5608 20120812072252
+178.137.5.91 2 2 11216 20120831230243
+83.149.8.218 2 11 64805 20120817000601
+83.149.9.18 2 11 64805 20120830132126
+109.120.157.112 1 1 5608 20120814142846
+91.122.221.200 6 18 93969 20120805021632
+217.212.231.63 2 8 63063 20120801162837
+83.149.8.230 3 18 64805 20120826093607
+78.108.89.122 1 1 249985 20120810064622
+87.255.1.6 9 20 113478 20120815173618
+95.25.138.111 1 10 56133 20120818024610
+87.228.69.160 3 12 69948 20120809124310
+178.137.128.162 4 4 22432 20120831040706
+87.255.1.60 2 14 103100 20120822134822
+193.41.78.3 4 13 75427 20120822093824
+81.25.53.111 2 13 102415 20120803102831
+87.255.14.190 3 12 67224 20120802123443
+213.247.136.68 8 26 151917 20120821103328
+87.255.14.74 2 11 61276 20120811094117
+83.149.8.114 3 12 69948 20120808101011
+95.25.254.129 2 20 112266 20120831185018
+95.27.25.65 1 10 56004 20120807080202
+89.169.99.138 3 12 69948 20120822103550
+83.149.8.134 8 18 107474 20120828152613
+81.25.53.116 4 25 127541 20120818193714
+95.165.210.86 2 13 104274 20120826172249
+87.255.14.148 3 12 69201 20120821103823
+194.7.161.147 3 13 72361 20120815170024
+78.108.81.181 1 1 5608 20120828141551
+89.175.170.131 9 28 166671 20120808145420
+193.106.136.56 6 6 33648 20120820090959
+87.255.13.34 4 14 112787 20120809173951
+91.206.15.79 2 11 64805 20120813145534
+178.140.140.1 3 12 69948 20120831142242
+95.25.53.241 2 11 64805 20120823081121
+87.255.16.140 4 17 125227 20120810122116
+193.41.76.109 4 13 74344 20120830141549
+217.118.66.33 1 10 56133 20120822102420
+82.145.208.197 3 12 64805 20120820104615
+178.71.120.176 1 1 5608 20120814235952
+95.25.218.104 2 12 63979 20120817230244
+92.243.167.156 1 10 56133 20120803180007
+82.145.208.130 4 25 77108 20120825094015
+176.14.221.207 4 26 123169 20120821152801
+193.105.40.18 1 1 8672 20120815115054
+95.25.87.244 1 10 56133 20120821105646
+87.228.19.191 10 53 257234 20120807100207
+178.219.32.54 3 12 69948 20120811132008
+213.87.134.133 2 11 64805 20120821111421
+83.149.9.31 2 11 64805 20120807212734
+178.67.203.207 1 10 56133 20120807102352
+89.222.174.138 2 11 64805 20120821160347
+95.168.183.195 3 3 22287 20120807005032
+77.108.125.78 2 11 61276 20120819191859
+95.25.143.214 1 10 56133 20120828094959
+95.72.148.211 4 18 125895 20120817013659
+95.27.30.57 1 10 56004 20120805192819
+83.149.8.149 3 13 107644 20120819163028
+95.25.18.238 1 2 7846 20120829083304
+194.186.74.65 3 12 70413 20120817110828
+195.151.174.5 2 7 20484 20120806155647
+92.36.121.238 1 10 56133 20120802132728
+85.192.10.3 2 11 64805 20120808105637
+87.255.14.150 5 15 89227 20120826115406
+109.207.13.22 1 1 5608 20120821161345
+62.190.137.137 2 11 63293 20120820111808
+85.141.81.70 3 12 69948 20120807023528
+213.87.134.232 2 11 64805 20120824153958
+89.169.189.29 3 12 65672 20120824225553
+128.72.211.6 1 10 56133 20120830103334
+178.219.32.59 2 11 61276 20120830125658
+83.149.8.162 1 1 5608 20120822222434
+89.255.92.24 3 12 69948 20120829104830
+89.255.92.88 2 11 64805 20120831182347
+85.10.211.46 3 3 22287 20120817130454
+195.242.218.133 6 6 33648 20120831184343
+62.181.37.194 6 16 96387 20120828103631
+92.36.8.90 4 14 84831 20120822093552
+79.165.26.92 3 12 69948 20120803141538
+195.210.151.12 1 10 56133 20120813163928
+87.255.14.113 3 12 69948 20120816112112
+87.255.1.81 2 11 64805 20120825100055
+82.145.208.195 1 10 56133 20120825185848
+83.242.207.231 1 10 56133 20120807104319
+89.169.195.153 3 12 69948 20120821191150
+83.149.8.212 1 10 56133 20120803000443
+85.26.152.209 6 16 96387 20120802162754
+83.149.8.142 2 11 61276 20120807112848
+188.123.231.38 1 10 56133 20120825141612
+81.176.230.40 2 2 11216 20120806164023
+95.25.49.68 2 11 64805 20120810112939
+85.249.2.254 4 15 76620 20120827172424
+193.106.136.37 2 2 11216 20120826052508
+93.80.2.40 3 12 69201 20120822141530
+109.207.13.12 0 1 9266 
+95.24.145.135 4 16 96335 20120820230450
+95.24.118.215 2 12 63979 20120803210122
+83.149.8.138 2 15 111270 20120827115359
+109.207.13.43 6 6 36467 20120821170049
+87.255.1.16 5 15 90439 20120809125638
+95.220.130.248 1 10 59197 20120819105947
+195.211.193.2 3 13 79688 20120814121948
+95.27.59.24 1 10 56133 20120805192933
+109.207.13.11 0 1 9266 
+79.164.130.168 3 12 70413 20120826222709
+178.238.115.130 5 18 106281 20120829105552
+193.106.136.59 4 4 22432 20120827154908
+213.87.135.58 2 11 64805 20120807160849
+87.255.1.3 6 16 95918 20120826001800
+95.25.3.96 1 2 7846 20120811183519
+80.67.245.56 4 13 74344 20120827141154
+188.94.225.50 2 11 64805 20120820161711
+93.157.175.170 3 12 65672 20120804094055
+83.149.8.203 3 14 72565 20120827164019
+83.149.8.183 4 14 84831 20120814123027
+95.25.183.249 2 12 63979 20120810200352
+89.169.20.189 5 16 83491 20120824151824
+95.27.117.73 1 10 56133 20120816122405
+87.255.14.155 2 11 64805 20120802194619
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20120801 20 54 323976 8
+20120802 32 115 671022 12
+20120803 23 108 578888 14
+20120804 20 50 252846 8
+20120805 23 83 452270 10
+20120806 13 35 214550 9
+20120807 48 204 1109822 23
+20120808 44 129 660487 16
+20120809 27 56 360242 8
+20120810 24 65 641460 10
+20120811 14 34 193200 7
+20120812 27 68 360519 12
+20120813 17 44 253039 9
+20120814 27 56 330268 13
+20120815 38 100 596699 16
+20120816 35 119 558961 14
+20120817 40 139 763735 14
+20120818 14 62 338260 7
+20120819 17 66 418849 7
+20120820 42 141 831167 16
+20120821 37 148 852378 17
+20120822 29 98 586463 14
+20120823 42 69 372238 11
+20120824 27 98 489408 11
+20120825 26 102 517406 10
+20120826 30 86 496429 10
+20120827 36 126 672605 14
+20120828 35 122 700330 12
+20120829 26 78 481415 9
+20120830 27 99 565825 12
+20120831 23 69 390016 12
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+5mn-15mn 18
+2mn-5mn 25
+0s-30s 273
+30s-2mn 44
+15mn-30mn 2
+30mn-1h 3
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 9
+/ 501 2736704 333 204
+/kak_nas_nayti.htm 142 1153376 15 91
+/stoimost.htm 87 437155 2 27
+/zamena-remont.html 35 153860 1 11
+/Rekomendacii.html 34 236280 2 12
+/kak_remontiruem.htm 33 185361 0 5
+/myadmin/index.php 27 192124 3 3
+/Katalog.html 23 126017 8 11
+/myadmin/Documentation.html 1 249985 1 1
+END_SIDER

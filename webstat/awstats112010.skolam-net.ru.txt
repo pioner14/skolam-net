@@ -1,0 +1,324 @@
+AWSTATS DATA FILE 7.0 (build 1.971)
+# If you remove this file, all statistics for date 201011 will be lost/reset.
+# Last config file used to build this data file was /usr/local/etc/awstats/awstats.skolam-net.ru.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 2003                
+POS_TIME 2648                
+POS_VISITOR 6084                
+POS_DAY 7777                
+POS_DOMAIN 3213                
+POS_LOGIN 3441                
+POS_ROBOT 3596                
+POS_WORMS 3825                
+POS_EMAILSENDER 3956                
+POS_EMAILRECEIVER 4099                
+POS_SESSION 8035                
+POS_SIDER 8172                
+POS_FILETYPES 4234                
+POS_DOWNLOADS 4353                
+POS_OS 4401                
+POS_BROWSER 4512                
+POS_SCREENSIZE 4714                
+POS_UNKNOWNREFERER 4788                
+POS_UNKNOWNREFERERBROWSER 4892                
+POS_ORIGIN 4991                
+POS_SEREFERRALS 5123                
+POS_PAGEREFS 5267                
+POS_SEARCHWORDS 5415                
+POS_KEYWORDS 5567                
+POS_MISC 2312                
+POS_ERRORS 5626                
+POS_CLUSTER 3297                
+POS_SIDER_404 5712                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20120602152043 1 0 9287416805676
+FirstTime 0
+LastTime 0
+LastUpdate 20120602160100 1 0 0 0 0
+TotalVisits 0                   
+TotalUnique 0                   
+MonthHostsKnown 0                   
+MonthHostsUnknown 69                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 1 4 5114
+1 0 9 50525 0 3 3214
+2 0 0 0 0 0 0
+3 0 0 0 0 1 2238
+4 0 0 0 0 2 2238
+5 0 0 0 0 0 0
+6 0 10 52763 0 0 0
+7 0 0 0 0 0 0
+8 0 0 0 0 1 0
+9 0 0 0 0 1 0
+10 0 10 52763 0 0 0
+11 0 18 101050 0 1 0
+12 0 9 50525 0 1 0
+13 0 20 69057 0 1 2238
+14 0 28 110316 0 1 0
+15 0 56 314654 0 2 2238
+16 0 0 0 0 0 0
+17 0 22 111470 0 0 0
+18 0 67 228027 0 0 0
+19 0 10 52763 0 0 0
+20 0 28 160841 0 0 0
+21 0 1 2238 0 2 4476
+22 0 0 0 0 1 0
+23 0 0 0 0 0 0
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 1
+ip 0 288 1356992
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 3
+slurp 8 15666 20101126034910 0
+yandex 8 0 20101116151004 0
+no_user_agent 1 4138 20101112004118 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 3
+css 35 67140 0 0
+jpg 70 1156123 0 0
+gif 183 133729 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS 7
+macosx 10
+bsdfreebsd 9
+winxp 136
+winlong 9
+win2003 1
+Unknown 2
+win7 121
+END_OS
+
+# Browser ID - Hits
+BEGIN_BROWSER 11
+msie6.0 51
+msie8.0 75
+mozilla 9
+msie7.0 18
+firefox1.5.0.4 9
+firefox3.6.12 19
+chrome7.0.517.44 37
+firefox3.5.11 9
+Unknown 2
+opera9.80 49
+safari5.0.2 10
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+; 20101115101309
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+; 20101115101309
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 0 0
+From1 0 0
+From2 0 0
+From3 0 0
+From4 0 288
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 1
+404 2 1952
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 1
+/images/cn_bg.jpg 2 http://www.skolam-net.ru/kak_nas_nayti.htm
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 69
+95.24.56.37 0 1 2786 
+87.255.1.6 0 38 59791 
+95.28.38.154 0 1 5753 
+95.84.208.252 0 10 59791 
+95.28.114.50 0 1 396 
+89.178.38.207 0 1 379 
+83.242.169.118 0 10 59791 
+82.204.237.87 0 9 50525 
+95.24.17.111 0 1 37231 
+81.19.79.131 0 9 50525 
+93.80.23.86 0 1 2238 
+81.211.10.102 0 9 50525 
+93.80.70.228 0 1 396 
+89.178.133.16 0 1 2238 
+95.27.76.70 0 1 5753 
+91.78.18.18 0 1 2238 
+81.177.37.24 0 2 4476 
+193.169.32.8 0 9 50525 
+178.177.159.211 0 10 59791 
+95.28.110.80 0 1 2786 
+95.25.86.99 0 1 695 
+95.27.156.170 0 1 396 
+95.24.56.200 0 1 37231 
+83.167.112.135 0 9 50525 
+87.228.112.56 0 10 59791 
+81.200.3.110 0 9 50525 
+95.25.88.100 0 1 9266 
+84.47.157.66 0 9 50525 
+91.206.15.74 0 9 50525 
+109.188.23.201 0 9 48654 
+89.235.173.42 0 19 59791 
+95.25.35.24 0 1 37231 
+95.25.161.195 0 2 9934 
+195.2.198.82 0 18 50525 
+93.80.99.240 0 1 396 
+95.28.2.46 0 1 379 
+93.80.228.235 0 1 2238 
+95.25.171.187 0 1 379 
+87.255.1.121 0 13 60945 
+89.178.133.23 0 1 695 
+95.27.69.198 0 1 2238 
+207.46.12.204 0 1 2238 
+89.178.198.157 0 1 668 
+85.26.155.6 0 9 50525 
+95.25.161.222 0 1 379 
+95.25.161.230 0 1 2238 
+95.24.107.237 0 1 379 
+95.27.251.165 0 1 668 
+193.169.32.7 0 9 50525 
+95.27.134.216 0 1 37231 
+95.24.107.191 0 2 3454 
+95.27.153.204 0 1 379 
+93.80.97.171 0 1 2786 
+93.80.37.15 0 1 695 
+95.27.184.148 0 1 396 
+87.255.1.89 0 9 50525 
+95.25.160.233 0 1 5753 
+95.25.161.197 0 1 37231 
+93.80.219.126 0 1 668 
+95.28.101.176 0 1 5753 
+95.26.145.92 0 1 5753 
+95.27.113.213 0 1 379 
+93.80.29.205 0 1 695 
+95.26.11.57 0 1 379 
+95.27.69.148 0 1 2786 
+95.27.111.124 0 1 379 
+95.27.134.182 0 1 2238 
+95.27.1.86 0 1 695 
+95.28.59.214 0 1 379 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 9
+20101112 0 57 323920 0
+20101113 0 51 281577 0
+20101114 0 1 2238 0
+20101115 0 20 112554 0
+20101116 0 36 149704 0
+20101117 0 19 103288 0
+20101125 0 76 229898 0
+20101126 0 19 103288 0
+20101127 0 9 50525 0
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 0
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 0
+END_SIDER
